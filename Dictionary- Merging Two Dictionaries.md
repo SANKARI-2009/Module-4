@@ -11,8 +11,28 @@ To write a Python program that merges **two dictionaries** and combines their ke
 
 ## 🧾 Program
 
-Add code here
+```
+# Define two dictionaries
+dict1 = {'a': 1, 'b': 2, 'c': 3}
+dict2 = {'c': 4, 'd': 5, 'e': 6}
+
+# Function to merge two dictionaries using ** unpacking
+def merge(d1, d2):
+    merged_dict = {**d1, **d2}
+    return merged_dict
+
+# Call the merge() function and print the result
+result = merge(dict1, dict2)
+print("Dictionary 1:", dict1)
+print("Dictionary 2:", dict2)
+print("Merged Dictionary:", result)
+```
 
 ## Output
-
+```
+Dictionary 1: {'a': 1, 'b': 2, 'c': 3}
+Dictionary 2: {'c': 4, 'd': 5, 'e': 6}
+Merged Dictionary: {'a': 1, 'b': 2, 'c': 4, 'd': 5, 'e': 6}
+```
 ## Result
+Thus, the Python program to merge two dictionaries using the ** unpacking operator and the merge() function was successfully implemented and executed. Notice that for the duplicate key 'c', the value from dict2 (4) overwrote the value from dict1 (3).
